@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script type="text/javascript" src="/___vscode_livepreview_injected_script"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>free website templates</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    .navbar {
+        display: flex;
+        gap: 35px;
+    }
+
+    .navbar a {
+        color: black;
+        text-decoration: none;
+        font-size: 20px;
+        margin-top: 20px;
+    }
+
+    .navbar a:hover {
+        color: #555;
+    }
+
+    .home {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .blog {
+        margin-left: 20px;
+    }
+
+    .contact {
+        margin-left: 20px;
+    }
+
+    .image-container {
+        display: flex;
+        justify-content: center;
+        flex: 1;
+    }
+
+    .image {
+        margin-top: 100px;
+        margin-bottom: 100px;
+        height: auto;
+        width: 900px;
+        object-fit: contain;
+        background: transparent;
+    }
+
+    .logo {
+        width: 100px;
+        height: auto;
+    }
+
+    #header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        gap: 250px;
+    }
+
+    /* Footer Styling */
+    footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-top: 1px solid #eaeaea;
+        gap: 10px;
+        margin-top: auto;
+    }
+
+    .instagram-link {
+        color: #e1306c;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    .instagram-link:hover {
+        text-decoration: underline;
+    }
+
+    .copyright {
+        color: #666;
+        font-size: 14px;
+        margin: 0;
+    }
+</style>
+
+<body>
+
+    <div id="header">
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+        </div>
+        <nav class="navbar">
+            <a class="home" href="#">HOME</a>
+            <a class="about" href="#">ABOUT</a>
+            <a class="blog" href="#">BLOG</a>
+            <a class="contact" href="#">CONTACT</a>
+        </nav>
+    </div>
+
+    <div class="image-container">
+        <img class="image" src="bg-home.jpg" alt="fruits">
+    </div>
+
+    <footer>
+        <a href="https://www.instagram.com" target="_blank" class="instagram-link">Follow us on Instagram</a>
+        <p class="copyright">&copy; 2026 free website templates. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

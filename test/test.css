@@ -1,0 +1,43 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+}
+
+#dev{
+    color:rgb(0, 0, 255);
+    border: 4px solid rgb(152, 124, 224);
+    padding: 20px;
+    margin : 0 auto;
+    width: 200px;
+    text-align : center;
+
+}
+
+h1 {
+    color: blue;
+    font-size: 40px;
+    
+}
+
+p {
+    color: black;
+    font-size: 20px;
+}
+
+form{
+    color : rgb(0,0,0);
+    text-align: left;
+}
+
+ul{
+    color : rgb(139, 68, 68);
+    list-style-type : square;
+    text-align: left;
+}
+
+button{
+    color:cornflowerblue;
+    background-color: aqua;
+    border-radius: 10px ;
+    border-color: black;
+}
